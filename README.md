@@ -79,8 +79,8 @@ The mobile application sends requests to the Node.js API, which processes the re
 
 ## Demonstrations
 
-- **Mobile Application:** [Insert mobile app demonstration link]
-- **Public Website:** [Insert website demonstration link]
+- **Mobile Application:** https://www.youtube.com/watch?v=Yk728COzKCY
+- **Public Website:** https://www.youtube.com/watch?v=H__yAlGE8Gg
 
 ---
 
